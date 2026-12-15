@@ -1,6 +1,10 @@
 {
   "name": "IIC-OSIC-TOOLS",
   "image": "hpretl/iic-osic-tools:latest",
-  "forwardPorts": [80],
-  "remoteUser": "root"
+  "remoteUser": "root",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": { "6080": { "label": "Desktop" } }
 }
